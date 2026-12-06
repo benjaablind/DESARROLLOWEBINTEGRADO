@@ -84,8 +84,9 @@ export class ApiService {
 
   /**
    * Normaliza cualquier fallo a ErrorApi.
-   * Si el backend respondio con su JSON de error se respeta su mensaje;
-   * si no hubo respuesta (estado 0) se avisa que el servidor no esta disponible.
+   * Si el backend respondio con su JSON de error se respetan su mensaje y su
+   * codigo; si no hubo respuesta (estado 0) se avisa que el servidor no esta
+   * disponible. Estado 0 no significa solo CORS: tambien backend apagado o red caida.
    */
   private traducirError(fallo: HttpErrorResponse, ruta: string): Observable<never> {
     const ahora = new Date().toISOString().slice(0, 19);
@@ -95,6 +96,7 @@ export class ApiService {
         () =>
           ({
             estado: 0,
+            codigo: 'SIN_CONEXION',
             mensaje: 'No se pudo conectar con el servidor',
             ruta,
             fechaHora: ahora,
@@ -109,6 +111,7 @@ export class ApiService {
         () =>
           ({
             estado: cuerpo.estado ?? fallo.status,
+            codigo: cuerpo.codigo,
             mensaje: cuerpo.mensaje as string,
             ruta: cuerpo.ruta ?? ruta,
             fechaHora: cuerpo.fechaHora ?? ahora,
