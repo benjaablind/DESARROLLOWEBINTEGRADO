@@ -18,3 +18,14 @@ Thumbs.db
 # no del proyecto. La coleccion versionada es el .json de esa carpeta.
 .postman/
 ProyectoFinal/postman/postman/
+
+# Secretos de docker compose (semana 17): solo se versiona .env.example
+.env
+**/.env
+
+# Archivos clinicos subidos en local
+ProyectoFinal/backend/uploads/
+
+# Builds de Angular
+dist/
+.angular/

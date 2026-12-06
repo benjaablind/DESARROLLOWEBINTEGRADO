@@ -1,0 +1,64 @@
+# Semana 17 - despliegue local del Sistema de Gestion Odontologica.
+#
+#   docker compose up -d --build      levantar todo
+#   http://localhost:8088             la aplicacion (admin / admin123, perfil lab)
+#
+# Solo el frontend publica un puerto. El backend y MySQL quedan en la red interna
+# de Docker: el navegador habla con Nginx y Nginx reenvia /api al backend.
+# Las credenciales salen del archivo .env (copiar .env.example), que no va a Git.
+
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: odontologia_db
+      MYSQL_USER: odontologia_app
+      MYSQL_PASSWORD: ${DB_PASSWORD:?Defina DB_PASSWORD en .env}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?Defina DB_ROOT_PASSWORD en .env}
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysql -h 127.0.0.1 -u\"$$MYSQL_USER\" -p\"$$MYSQL_PASSWORD\" \"$$MYSQL_DATABASE\" -e 'SELECT 1' >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 60s
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      # "lab" carga la clinica de ejemplo y sus cuentas de prueba (DatosIniciales).
+      # En un servidor publico: prod, sin usuarios con contrasenas conocidas.
+      SPRING_PROFILES_ACTIVE: lab
+      SPRING_DATASOURCE_URL: jdbc:mysql://db:3306/odontologia_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Lima
+      SPRING_DATASOURCE_USERNAME: odontologia_app
+      SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD:?Defina DB_PASSWORD en .env}
+      SPRING_JPA_HIBERNATE_DDL_AUTO: update
+      SPRING_JPA_SHOW_SQL: "false"
+      JWT_SECRET_BASE64: ${JWT_SECRET_BASE64:?Defina JWT_SECRET_BASE64 en .env}
+      # Detras de Nginx hay un solo origen; CORS solo importa si se usa ng serve.
+      CORS_ORIGENES: http://localhost:8088
+    volumes:
+      # Las radiografias y documentos subidos: en la base solo van sus metadatos.
+      - archivos_data:/app/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+    expose:
+      - "8080"
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    ports:
+      # Solo en este equipo (127.0.0.1); no se abre a la red local ni a Internet.
+      - "127.0.0.1:8088:80"
+    depends_on:
+      - backend
+
+volumes:
+  mysql_data:
+  archivos_data:

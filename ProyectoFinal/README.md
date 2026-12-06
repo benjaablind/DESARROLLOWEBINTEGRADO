@@ -6,14 +6,16 @@ Proyecto final del curso Desarrollo Web Integrado (100000ST61). Aplicación de t
 
 El desarrollo sigue las etapas del curso y el plan de trabajo del equipo, que están en [Plan_de_trabajo_6_integrantes_Sistema_Odontologico.docx](Plan_de_trabajo_6_integrantes_Sistema_Odontologico.docx).
 
-Lo implementado corresponde a las semanas 1 a 15:
+Lo implementado corresponde a las semanas 1 a 17:
 
 | Etapa | Contenido | Estado |
 |-------|-----------|--------|
 | Semanas 1 a 4 | Spring Boot, API REST, controladores, servicios, inyección de dependencias, DTOs, validaciones, manejo de excepciones y pruebas con JUnit y MockMvc | Implementado |
 | Semanas 6 a 10 | MySQL, JPA, Hibernate, CRUD, JPQL, transacciones, Spring Security, roles y JWT | Implementado |
 | Semanas 11 a 15 | Angular, componentes, SCSS, rutas, formularios y consumo de la API con JWT | Implementado |
-| Semanas 16 a 18 | Integración final, optimización y despliegue | Pendiente |
+| Semana 16 | Comunicación frontend-backend: CORS por entorno, contrato de errores con `codigo`, fechas ISO y página de diagnóstico | Implementado |
+| Semana 17 | Despliegue con Docker Compose: Nginx + Spring Boot + MySQL | Implementado |
+| Semana 18 | Sustentación final | Pendiente |
 
 ### Qué cambió en las semanas 6 a 10
 
@@ -131,6 +133,17 @@ Usuarios de demostración, uno por rol:
 | `rdiaz` | `rdiaz123` | RECEPCIONISTA | Pacientes, citas, pagos y reportes |
 | `jpalma` | `jpalma123` | ASISTENTE | Consultar pacientes y citas |
 
+### Con Docker (semana 17)
+
+Con Docker Desktop instalado, no hace falta Java, Node ni MySQL en el equipo. Desde `ProyectoFinal/`:
+
+```powershell
+Copy-Item .env.example .env   # y completar las tres claves
+docker compose up -d --build
+```
+
+La aplicación queda en `http://localhost:8088`. Nginx sirve Angular y reenvía `/api` al backend. Los detalles y la matriz de pruebas están en [GUIA_SEMANAS_16_17.md](GUIA_SEMANAS_16_17.md).
+
 ## Pruebas
 
 Desde `backend/`:
@@ -140,11 +153,12 @@ Desde `backend/`:
 .\mvnw.cmd test  # PowerShell
 ```
 
-Son 178 pruebas de integración con JUnit 5 y MockMvc. No necesitan MySQL: usan una base H2 en memoria, en modo compatible con MySQL.
+Son 199 pruebas de integración con JUnit 5 y MockMvc. No necesitan MySQL: usan una base H2 en memoria, en modo compatible con MySQL.
 
 - Las 156 originales, una clase por módulo, ahora corren sobre la base de datos.
 - `TransaccionesYPersistenciaTest` (3): reprogramar una cita hace rollback completo si falla el segundo paso, y borrar un paciente con historial responde 409.
 - `SeguridadTest` (17): login real con BCrypt y JWT, token alterado o vencido, y la matriz de permisos de cada rol.
+- Semana 16 (21): `CorsTest` (3), `ContratoErroresTest` (7) y `DiagnosticoControllerTest` (11). Cubren CORS por origen, el contrato de errores y el endpoint de diagnóstico.
 
 ## Reglas de trabajo del equipo
 
