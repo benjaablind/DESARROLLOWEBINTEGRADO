@@ -31,6 +31,7 @@ const PERMISOS_POR_ROL: Record<Rol, string[]> = {
     'archivos',
     'reportes',
     'usuarios',
+    'diagnostico',
   ],
   ODONTOLOGO: [
     'dashboard',

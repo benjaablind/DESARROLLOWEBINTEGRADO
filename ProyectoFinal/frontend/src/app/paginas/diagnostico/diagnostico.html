@@ -1,0 +1,196 @@
+<div class="titulo-pagina">
+  <div>
+    <h1>Diagnóstico de integración</h1>
+    <span class="subtitulo">Angular → API REST → Spring Boot → MySQL, con evidencia HTTP</span>
+  </div>
+</div>
+
+<div class="grid-2 paneles">
+  <!-- ------------------------------ Estado ------------------------------- -->
+  <section class="card">
+    <div class="card-encabezado">
+      <h2>Estado de la API</h2>
+      <button
+        type="button"
+        class="btn btn-primario btn-sm"
+        (click)="consultarEstado()"
+        [disabled]="consultando()"
+      >
+        {{ consultando() ? 'Consultando...' : 'Consultar estado' }}
+      </button>
+    </div>
+
+    @if (errorEstado(); as fallo) {
+      <div class="alerta alerta-error" role="alert">
+        <span><strong>{{ fallo.estado }} {{ fallo.codigo }}</strong> · {{ fallo.mensaje }}</span>
+      </div>
+    }
+
+    @if (estado(); as e) {
+      <dl class="datos">
+        <dt>API</dt>
+        <dd>
+          <span [class]="e.estado === 'OPERATIVO' ? 'badge badge-exito' : 'badge badge-peligro'">
+            {{ e.estado }}
+          </span>
+          {{ e.servicio }}
+        </dd>
+        <dt>Fecha del servidor</dt>
+        <dd><code>{{ e.fecha }}</code> · {{ e.zonaHoraria }}</dd>
+        <dt>Perfil</dt>
+        <dd><code>{{ e.perfiles.join(', ') }}</code></dd>
+        <dt>Base de datos</dt>
+        <dd>
+          <span
+            [class]="e.baseDeDatos.estado === 'CONECTADA' ? 'badge badge-exito' : 'badge badge-peligro'"
+          >
+            {{ e.baseDeDatos.estado }}
+          </span>
+          {{ e.baseDeDatos.motor }} {{ e.baseDeDatos.version }} · {{ e.baseDeDatos.latenciaMs }} ms
+        </dd>
+      </dl>
+    } @else if (!errorEstado()) {
+      <p class="texto-suave">
+        Consulta <code>GET /api/diagnostico/estado</code>: la API abre una conexión real con la base
+        de datos y devuelve su estado.
+      </p>
+    }
+  </section>
+
+  <!-- ---------------------------- Validacion ----------------------------- -->
+  <section class="card">
+    <div class="card-encabezado">
+      <h2>Validar un JSON</h2>
+    </div>
+
+    <form [formGroup]="formulario" (ngSubmit)="enviar()" novalidate>
+      <div class="form-campo">
+        <label for="dg-nombre">Nombre <span class="requerido">*</span></label>
+        <input id="dg-nombre" type="text" formControlName="nombre" />
+        @if (formulario.controls.nombre.touched && formulario.controls.nombre.invalid) {
+          <span class="form-error">Ingrese entre 3 y 120 caracteres.</span>
+        }
+      </div>
+
+      <div class="grid-2">
+        <div class="form-campo">
+          <label for="dg-monto">Monto (S/) <span class="requerido">*</span></label>
+          <input id="dg-monto" type="number" step="0.01" min="0.01" formControlName="monto" />
+          @if (formulario.controls.monto.touched && formulario.controls.monto.invalid) {
+            <span class="form-error">Monto mayor a 0, con hasta 2 decimales.</span>
+          }
+        </div>
+
+        <div class="form-campo">
+          <label for="dg-fecha">Fecha <span class="requerido">*</span></label>
+          <input id="dg-fecha" type="date" formControlName="fecha" [max]="hoy" />
+          @if (formulario.controls.fecha.touched && formulario.controls.fecha.invalid) {
+            <span class="form-error">Elija una fecha.</span>
+          }
+        </div>
+      </div>
+
+      <div class="form-campo">
+        <label for="dg-correo">Correo (opcional)</label>
+        <input id="dg-correo" type="email" formControlName="correo" />
+        @if (formulario.controls.correo.touched && formulario.controls.correo.invalid) {
+          <span class="form-error">El correo no tiene un formato válido.</span>
+        }
+      </div>
+
+      <div class="form-acciones">
+        <button type="submit" class="btn btn-primario" [disabled]="enviando()">
+          {{ enviando() ? 'Enviando...' : 'Enviar JSON' }}
+        </button>
+      </div>
+    </form>
+
+    @if (respuesta(); as r) {
+      <div class="alerta alerta-exito" role="status">
+        <span><strong>200</strong> · {{ r.mensaje }}</span>
+      </div>
+      <pre class="json">{{ r.nombre }} · S/ {{ r.monto }} · {{ r.fecha }}{{ r.correo ? ' · ' + r.correo : '' }}</pre>
+    }
+    @if (errorEnvio(); as fallo) {
+      <div class="alerta alerta-error" role="alert">
+        <span><strong>{{ fallo.estado }} {{ fallo.codigo }}</strong> · {{ fallo.mensaje }}</span>
+      </div>
+    }
+  </section>
+</div>
+
+<!-- ------------------------------ Casos ---------------------------------- -->
+<section class="card casos">
+  <div class="card-encabezado">
+    <div>
+      <h2>Casos de falla controlados</h2>
+      <span class="texto-suave texto-pequeno">
+        Matriz de la guía de la semana 16, ejecutada contra el backend real.
+      </span>
+    </div>
+    <button
+      type="button"
+      class="btn btn-secundario btn-sm"
+      (click)="ejecutarTodos()"
+      [disabled]="enCurso() !== null"
+    >
+      Ejecutar todos
+    </button>
+  </div>
+
+  <div class="tabla-scroll">
+    <table class="tabla">
+      <thead>
+        <tr>
+          <th>Caso</th>
+          <th>Solicitud</th>
+          <th>Esperado</th>
+          <th>Obtenido</th>
+          <th>Mensaje del backend</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (caso of casos; track caso.id) {
+          <tr>
+            <td>
+              <strong>{{ caso.id }}</strong><br />
+              <span class="texto-suave texto-pequeno">{{ caso.descripcion }}</span>
+            </td>
+            <td><code class="solicitud">{{ caso.solicitud }}</code></td>
+            <td>
+              <span [class]="claseEstado(caso.estadoEsperado)">{{ caso.estadoEsperado }}</span>
+              {{ caso.codigoEsperado ?? '' }}
+            </td>
+            <td>
+              @if (resultados()[caso.id]; as r) {
+                <span [class]="claseEstado(r.estado)">{{ r.estado }}</span>
+                {{ r.codigo ?? '' }}
+                <span
+                  class="texto-pequeno"
+                  [class.coincide]="r.coincide"
+                  [class.no-coincide]="!r.coincide"
+                >
+                  {{ r.coincide ? 'Coincide' : 'No coincide' }} · {{ r.ms }} ms
+                </span>
+              } @else {
+                <span class="texto-suave">—</span>
+              }
+            </td>
+            <td class="texto-pequeno">{{ resultados()[caso.id]?.mensaje ?? '' }}</td>
+            <td class="texto-derecha">
+              <button
+                type="button"
+                class="btn btn-fantasma btn-sm"
+                (click)="ejecutarCaso(caso)"
+                [disabled]="enCurso() === caso.id"
+              >
+                Probar
+              </button>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</section>

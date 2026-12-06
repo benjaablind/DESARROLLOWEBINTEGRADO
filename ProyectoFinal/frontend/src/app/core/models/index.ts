@@ -13,3 +13,4 @@ export * from './pago.model';
 export * from './archivo.model';
 export * from './dashboard.model';
 export * from './reporte.model';
+export * from './diagnostico.model';

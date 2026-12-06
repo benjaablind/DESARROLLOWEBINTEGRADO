@@ -100,6 +100,14 @@ export const routes: Routes = [
         loadComponent: () =>
           import('./paginas/usuarios/usuarios').then((m) => m.UsuariosComponent),
       },
+      {
+        // Semana 16: diagnostico de la integracion, solo para el administrador.
+        path: 'diagnostico',
+        data: { modulo: 'diagnostico' },
+        title: 'Diagnostico - Clinica Dental',
+        loadComponent: () =>
+          import('./paginas/diagnostico/diagnostico').then((m) => m.DiagnosticoComponent),
+      },
     ],
   },
   {
