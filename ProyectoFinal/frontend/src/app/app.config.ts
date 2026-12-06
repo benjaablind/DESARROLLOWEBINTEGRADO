@@ -5,6 +5,7 @@ import { provideClientHydration, withEventReplay } from '@angular/platform-brows
 
 import { routes } from './app.routes';
 import { authInterceptor } from './core/interceptors/auth.interceptor';
+import { registroErroresInterceptor } from './core/interceptors/registro-errores.interceptor';
 
 export const appConfig: ApplicationConfig = {
   providers: [
@@ -12,7 +13,9 @@ export const appConfig: ApplicationConfig = {
     provideRouter(routes, withComponentInputBinding()),
     // withFetch() usa la API fetch del navegador y es la opcion recomendada con SSR.
     // authInterceptor adjunta el JWT a cada peticion a la API.
-    provideHttpClient(withFetch(), withInterceptors([authInterceptor])),
+    // registroErroresInterceptor (semana 16) reintenta una vez los GET por falla
+    // de red y registra metodo, ruta y estado de cada error, sin datos sensibles.
+    provideHttpClient(withFetch(), withInterceptors([authInterceptor, registroErroresInterceptor])),
     provideClientHydration(withEventReplay()),
   ],
 };
