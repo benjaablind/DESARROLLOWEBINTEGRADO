@@ -1,0 +1,74 @@
+
+> frontend@0.0.0 build
+> ng build
+
+[33m❯[39m Building...
+[32m✔[39m Building...
+[35mBrowser bundles[39m     
+[1mInitial chunk files[22m [2m | [22m[1mNames[22m           [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mchunk-EEQKDJ36.js[39m   [2m | [22m[2m-[22m               [2m | [22m[36m208.67 kB[39m[2m | [22m               [36m61.11 kB[39m
+[32mchunk-AI6ZRBBI.js[39m   [2m | [22m[2m-[22m               [2m | [22m [36m89.40 kB[39m[2m | [22m               [36m22.62 kB[39m
+[32mstyles-NJUZN2SF.css[39m [2m | [22m[2mstyles[22m          [2m | [22m [36m12.36 kB[39m[2m | [22m                [36m2.92 kB[39m
+[32mmain-I6IG36SJ.js[39m    [2m | [22m[2mmain[22m            [2m | [22m  [36m6.80 kB[39m[2m | [22m                [36m2.36 kB[39m
+[32mchunk-7L4WLOIK.js[39m   [2m | [22m[2m-[22m               [2m | [22m  [36m2.37 kB[39m[2m | [22m              [36m906 bytes[39m
+[32mchunk-2CHVH64L.js[39m   [2m | [22m[2m-[22m               [2m | [22m  [36m2.23 kB[39m[2m | [22m              [36m838 bytes[39m
+[32mchunk-B2WQJFF4.js[39m   [2m | [22m[2m-[22m               [2m | [22m[36m570 bytes[39m[2m | [22m              [36m570 bytes[39m
+
+[1m [22m                   [2m | [22m[1mInitial total[22m   [2m | [22m[1m322.41 kB[22m[2m | [22m               [1m91.33 kB[22m
+
+[1mLazy chunk files[22m    [2m | [22m[1mNames[22m           [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mchunk-7F4PS5BZ.js[39m   [2m | [22m[2m-[22m               [2m | [22m [36m44.14 kB[39m[2m | [22m                [36m8.88 kB[39m
+[32mchunk-IUDKHR23.js[39m   [2m | [22m[2mcitas[22m           [2m | [22m [36m41.27 kB[39m[2m | [22m                [36m9.64 kB[39m
+[32mchunk-6GWBR5OZ.js[39m   [2m | [22m[2mreportes[22m        [2m | [22m [36m33.31 kB[39m[2m | [22m                [36m7.56 kB[39m
+[32mchunk-AYC2MZRH.js[39m   [2m | [22m[2mtratamientos[22m    [2m | [22m [36m31.82 kB[39m[2m | [22m                [36m7.73 kB[39m
+[32mchunk-HJM2TGGA.js[39m   [2m | [22m[2marchivos[22m        [2m | [22m [36m29.06 kB[39m[2m | [22m                [36m8.22 kB[39m
+[32mchunk-5WZ6SRVA.js[39m   [2m | [22m[2mhistorias[22m       [2m | [22m [36m27.18 kB[39m[2m | [22m                [36m6.76 kB[39m
+[32mchunk-IGWTFFZD.js[39m   [2m | [22m[2modontograma[22m     [2m | [22m [36m26.95 kB[39m[2m | [22m                [36m6.93 kB[39m
+[32mchunk-H2JP4GYK.js[39m   [2m | [22m[2musuarios[22m        [2m | [22m [36m25.23 kB[39m[2m | [22m                [36m5.73 kB[39m
+[32mchunk-Q5ZGRHO5.js[39m   [2m | [22m[2mpacientes[22m       [2m | [22m [36m24.34 kB[39m[2m | [22m                [36m6.45 kB[39m
+[32mchunk-TEU5EZ7L.js[39m   [2m | [22m[2mpagos[22m           [2m | [22m [36m20.04 kB[39m[2m | [22m                [36m5.71 kB[39m
+[32mchunk-TFQML3IR.js[39m   [2m | [22m[2mpaciente-detalle[22m[2m | [22m [36m17.05 kB[39m[2m | [22m                [36m5.12 kB[39m
+[32mchunk-BAS4UIOF.js[39m   [2m | [22m[2mdiagnostico[22m     [2m | [22m [36m11.70 kB[39m[2m | [22m                [36m3.79 kB[39m
+[32mchunk-HBZK4FM3.js[39m   [2m | [22m[2mlayout[22m          [2m | [22m [36m10.24 kB[39m[2m | [22m                [36m3.08 kB[39m
+[32mchunk-5OSV3LIN.js[39m   [2m | [22m[2mlogin[22m           [2m | [22m [36m10.18 kB[39m[2m | [22m                [36m3.35 kB[39m
+[32mchunk-EDJ2UMLV.js[39m   [2m | [22m[2mdashboard[22m       [2m | [22m  [36m9.62 kB[39m[2m | [22m                [36m3.05 kB[39m
+[2m...and 10 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+
+[35mServer bundles[39m      
+[1mInitial chunk files[22m [2m | [22m[1mNames[22m           [2m | [22m [1mRaw size[22m
+[32mserver.mjs[39m          [2m | [22m[2mserver[22m          [2m | [22m[36m819.11 kB[39m[2m | [22m                       
+[32mmain.server.mjs[39m     [2m | [22m[2mmain.server[22m     [2m | [22m[36m451.33 kB[39m[2m | [22m                       
+[32mpolyfills.server.mjs[39m[2m | [22m[2mpolyfills.server[22m[2m | [22m[36m234.88 kB[39m[2m | [22m                       
+[32mchunk-XGEH6W27.mjs[39m  [2m | [22m[2m-[22m               [2m | [22m[36m208.67 kB[39m[2m | [22m                       
+[32mchunk-KSJGP2R4.mjs[39m  [2m | [22m[2m-[22m               [2m | [22m [36m89.69 kB[39m[2m | [22m                       
+[32mchunk-6J6AH5A2.mjs[39m  [2m | [22m[2m-[22m               [2m | [22m  [36m2.44 kB[39m[2m | [22m                       
+[32mchunk-4CSL5IN4.mjs[39m  [2m | [22m[2m-[22m               [2m | [22m  [36m2.26 kB[39m[2m | [22m                       
+[32mchunk-ITOR7NUX.mjs[39m  [2m | [22m[2m-[22m               [2m | [22m  [36m1.38 kB[39m[2m | [22m                       
+[32mchunk-KYQQYI4M.mjs[39m  [2m | [22m[2m-[22m               [2m | [22m  [36m1.01 kB[39m[2m | [22m                       
+[32mchunk-ZMK7BRPX.mjs[39m  [2m | [22m[2m-[22m               [2m | [22m[36m604 bytes[39m[2m | [22m                       
+
+[1mLazy chunk files[22m    [2m | [22m[1mNames[22m           [2m | [22m [1mRaw size[22m
+[32mchunk-WDFXVGVH.mjs[39m  [2m | [22m[2m-[22m               [2m | [22m [36m44.21 kB[39m[2m | [22m                       
+[32mchunk-JWIPH4XU.mjs[39m  [2m | [22m[2mcitas[22m           [2m | [22m [36m41.35 kB[39m[2m | [22m                       
+[32mchunk-AUZTYG2R.mjs[39m  [2m | [22m[2mreportes[22m        [2m | [22m [36m33.38 kB[39m[2m | [22m                       
+[32mchunk-OFGENS4P.mjs[39m  [2m | [22m[2mtratamientos[22m    [2m | [22m [36m31.90 kB[39m[2m | [22m                       
+[32mchunk-5LEIDJI4.mjs[39m  [2m | [22m[2marchivos[22m        [2m | [22m [36m29.13 kB[39m[2m | [22m                       
+[32mchunk-GK3E7YDS.mjs[39m  [2m | [22m[2mhistorias[22m       [2m | [22m [36m27.24 kB[39m[2m | [22m                       
+[32mchunk-2SSDZSTF.mjs[39m  [2m | [22m[2modontograma[22m     [2m | [22m [36m27.02 kB[39m[2m | [22m                       
+[32mchunk-UO6GKJ5E.mjs[39m  [2m | [22m[2musuarios[22m        [2m | [22m [36m25.30 kB[39m[2m | [22m                       
+[32mchunk-GARFEPDW.mjs[39m  [2m | [22m[2mpacientes[22m       [2m | [22m [36m24.41 kB[39m[2m | [22m                       
+[32mchunk-TEE5RKVP.mjs[39m  [2m | [22m[2mpagos[22m           [2m | [22m [36m20.10 kB[39m[2m | [22m                       
+[32mchunk-46AVR3FE.mjs[39m  [2m | [22m[2mpaciente-detalle[22m[2m | [22m [36m17.13 kB[39m[2m | [22m                       
+[32mchunk-KUERU4XA.mjs[39m  [2m | [22m[2mxhr2[22m            [2m | [22m [36m12.17 kB[39m[2m | [22m                       
+[32mchunk-LYHAGGDF.mjs[39m  [2m | [22m[2mxhr2[22m            [2m | [22m [36m12.07 kB[39m[2m | [22m                       
+[32mchunk-7TBZYAL5.mjs[39m  [2m | [22m[2mdiagnostico[22m     [2m | [22m [36m11.77 kB[39m[2m | [22m                       
+[32mchunk-WPN5JFCK.mjs[39m  [2m | [22m[2mlayout[22m          [2m | [22m [36m10.30 kB[39m[2m | [22m                       
+[2m...and 12 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+[35mPrerendered 0 static routes.[39m
+Application bundle generation complete. [21.383 seconds] - 2026-12-07T16:02:03.641Z
+
+Output location: C:\Users\idk\Downloads\desarollo web\DESARROLLOWEBINTEGRADO\ProyectoFinal\frontend\dist\frontend
+
+exit=0

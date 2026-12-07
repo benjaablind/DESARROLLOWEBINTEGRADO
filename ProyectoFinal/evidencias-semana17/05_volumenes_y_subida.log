@@ -1,0 +1,20 @@
+== Extra 1: subida de 5 MB a traves de Nginx (client_max_body_size 12m)
+estado=201 archivo id=1
+
+== Extra 2: docker compose down (sin -v) y up -> contenedores nuevos, mismos volumenes
+antes:   pagos=8
+despues: pagos=8
+descarga del archivo 1 tras recrear: 200 5000000 bytes
+carga de datos de ejemplo en el 2do arranque (0 = no duplica): 0
+
+== Extra 3: backend recreado y detenido -> Nginx (antes 504 tras 60 s)
+estado=504 en 5.004465s
+backend de nuevo: 401
+
+== Zona horaria
+backend: Mon Dec  7 11:27:12 AM -05 2026
+db:      2026-12-07 11:27:12	-05
+
+== Extra 3 (repetido tras la correccion de nginx.conf): down/up, luego backend detenido
+{"estado":502,"codigo":"SERVICIO_NO_DISPONIBLE","mensaje":"El servidor de la aplicacion no responde. Intente de nuevo en unos segundos","ruta":"/api/pacientes"}  -> 502 en 0.083774s
+backend de nuevo: 401

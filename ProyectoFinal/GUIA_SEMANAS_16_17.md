@@ -68,17 +68,19 @@ Solo el frontend publica un puerto, y únicamente en `127.0.0.1`. El backend y M
 |---------|----------------|
 | `backend/Dockerfile` | Compila con el JDK 25 y el Maven Wrapper. Ejecuta con el JRE 25 y un usuario sin privilegios. |
 | `frontend/Dockerfile` | Compila Angular con Node 24 y sirve los archivos con Nginx 1.28. |
-| `frontend/nginx.conf` | Envía `/api/` al backend y cualquier otra ruta a `index.html`. Acepta subidas de hasta 12 MB. |
+| `frontend/nginx.conf` | Envía `/api/` al backend y cualquier otra ruta a `index.html`. Acepta subidas de hasta 12 MB. Si el backend no responde, devuelve un 502 en formato JSON. |
 | `compose.yaml` | Define los servicios `db`, `backend` y `frontend`, con los volúmenes `mysql_data` (las tablas) y `archivos_data` (radiografías y documentos). |
 | `.env.example` | Plantilla de las claves. El archivo `.env` real no se sube a Git. |
 
-### Requisitos en Windows
+### Dónde correrlo
 
-Docker Desktop necesita WSL 2. Se instala una sola vez desde PowerShell como administrador y luego hay que **reiniciar el equipo**:
+Hay dos formas de correrlo.
 
-```powershell
-wsl --install --no-distribution
-```
+- **GitHub Codespaces (la que usamos).** Trae Docker instalado y no necesita nada en la PC.
+  1. En el repositorio, ir a *Code → Codespaces → Create codespace* sobre la rama.
+  2. Usar los mismos comandos de abajo en la terminal del Codespace. Allí se usa `openssl rand -base64 32` para la clave JWT.
+  3. Para ver la aplicación, abrir la pestaña *Ports* (puerto 8088) o ejecutar `gh codespace ports forward 8088:8088` en la PC.
+- **Docker Desktop en Windows.** Necesita WSL 2 y el hipervisor de Windows activo (`bcdedit /set hypervisorlaunchtype auto` y reiniciar). Ese cambio puede afectar a emuladores o a versiones antiguas de VirtualBox.
 
 ### Levantar el sistema
 
@@ -129,7 +131,9 @@ Los casos de la guía están adaptados a la clínica:
 | P11 | `docker compose stop backend` | 502 y un mensaje de error en pantalla |
 | P12 | JWT alterado o vencido | 401 y nada cambia |
 
-Las pruebas P01 a P12 se ejecutan con Docker Desktop en marcha. Los casos P02 a P07 y P12 ya los cubren las pruebas del backend (`SeguridadTest`, `PagoControllerTest`), que no dependen de Docker.
+`bash evidencias-semana17/probar_p01_p12.sh` ejecuta la matriz completa. El 7 de diciembre de 2026, en un Codespace, dio **17 comprobaciones correctas y 0 fallos**. Las evidencias de la sección 16.2, el registro de cada prueba y los cuatro fallos encontrados al desplegar, con su solución, están en [evidencias-semana17/](evidencias-semana17/README.md).
+
+Con el backend caído, Nginx responde `502` con el mismo contrato de errores de la API (`codigo: SERVICIO_NO_DISPONIBLE`), y Angular muestra "El servidor de la aplicación no responde".
 
 ## Qué faltaría para un servidor público
 
