@@ -81,7 +81,9 @@ check P09 "tras reiniciar el backend, los pagos siguen ($pagos0)" "$pagos0" "$pa
 
 # P11 - backend fuera de servicio
 docker compose stop backend >/dev/null 2>&1
-check P11 "backend detenido: Nginx responde" 502 "$(estado "$BASE/api/pacientes")"
+cuerpo=$(curl -s -w '|%{http_code}' "$BASE/api/pacientes")
+check P11 "backend detenido: Nginx responde con el contrato" "502 SERVICIO_NO_DISPONIBLE" \
+  "${cuerpo##*|} $(py "d.get('codigo')" <<<"${cuerpo%|*}")"
 check P11b "...y la SPA sigue cargando" 200 "$(estado "$BASE/")"
 docker compose start backend >/dev/null 2>&1; esperar_backend
 
