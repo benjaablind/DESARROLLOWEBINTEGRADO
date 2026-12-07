@@ -12,6 +12,7 @@ services:
     image: mysql:8.4
     restart: unless-stopped
     environment:
+      TZ: America/Lima
       MYSQL_DATABASE: odontologia_db
       MYSQL_USER: odontologia_app
       MYSQL_PASSWORD: ${DB_PASSWORD:?Defina DB_PASSWORD en .env}
@@ -33,6 +34,9 @@ services:
       # "lab" carga la clinica de ejemplo y sus cuentas de prueba (DatosIniciales).
       # En un servidor publico: prod, sin usuarios con contrasenas conocidas.
       SPRING_PROFILES_ACTIVE: lab
+      # Los contenedores arrancan en UTC: desde las 19:00 de Lima, LocalDate.now()
+      # ya seria el dia siguiente (citas de "hoy", fechas que no pueden ser futuras).
+      TZ: America/Lima
       SPRING_DATASOURCE_URL: jdbc:mysql://db:3306/odontologia_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Lima
       SPRING_DATASOURCE_USERNAME: odontologia_app
       SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD:?Defina DB_PASSWORD en .env}
