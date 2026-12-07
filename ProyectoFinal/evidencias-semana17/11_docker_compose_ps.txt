@@ -1,0 +1,4 @@
+SERVICE    STATE     STATUS                    PORTS
+backend    running   Up 9 seconds              8080/tcp
+db         running   Up 30 seconds (healthy)   3306/tcp, 33060/tcp
+frontend   running   Up 19 seconds             127.0.0.1:8088->80/tcp

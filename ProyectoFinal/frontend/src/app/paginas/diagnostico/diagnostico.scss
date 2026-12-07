@@ -1,0 +1,63 @@
+/* Diagnostico de integracion (semana 16). */
+
+:host {
+  display: block;
+}
+
+.paneles {
+  align-items: start;
+  margin-bottom: var(--e-4);
+}
+
+.datos {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--e-2) var(--e-4);
+  margin: 0;
+}
+
+.datos dt {
+  color: var(--c-texto-medio);
+  font-weight: 600;
+}
+
+.datos dd {
+  margin: 0;
+}
+
+code,
+.json {
+  font-family: Consolas, 'Cascadia Mono', monospace;
+  font-size: 0.85rem;
+}
+
+.json {
+  margin: var(--e-2) 0 0;
+  padding: var(--e-3);
+  background: var(--c-superficie-2);
+  border-radius: var(--r-md);
+  white-space: pre-wrap;
+}
+
+.solicitud {
+  display: block;
+  min-width: 14rem;
+  max-width: 24rem;
+  color: var(--c-texto-medio);
+  /* La tabla global usa nowrap; el JSON de ejemplo si se parte en lineas para
+     que las columnas Esperado y Obtenido entren en pantallas de 1366 px. */
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.coincide {
+  color: var(--c-exito);
+}
+
+.no-coincide {
+  color: var(--c-peligro);
+}
+
+.card + .card {
+  margin-top: var(--e-4);
+}

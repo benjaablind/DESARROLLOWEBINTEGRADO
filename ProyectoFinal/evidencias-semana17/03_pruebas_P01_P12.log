@@ -1,0 +1,25 @@
+== Matriz P01-P12  2026-12-07 16:28:33
+SERVICE    STATE     STATUS                        PORTS
+backend    running   Up 13 seconds                 8080/tcp
+db         running   Up About a minute (healthy)   3306/tcp, 33060/tcp
+frontend   running   Up 14 seconds                 127.0.0.1:8088->80/tcp
+
+OK    P01  GET / sirve Angular                                     esperado=200+app-root obtenido=200+app-root
+OK    P02  GET /api/pacientes sin JWT                              esperado=401 obtenido=401
+OK    P03  login admin devuelve token firmado (3 partes)           esperado=3 obtenido=3
+OK    P04  jpalma (ASISTENTE) lista pacientes                      esperado=200 obtenido=200
+OK    P05  jpalma intenta registrar un paciente                    esperado=403 obtenido=403
+OK    P05b ...y no se escribio nada                                esperado=6 obtenido=6
+OK    P06  rdiaz registra pago de 1.00 (tratamiento 1)             esperado=201 obtenido=201
+OK    P06b ...el saldo baja en 1.00 (299.0 -> 298.0)               esperado=si obtenido=si
+OK    P07  pago mayor al saldo                                     esperado=400 REGLA_NEGOCIO obtenido=400 REGLA_NEGOCIO
+OK    P07b ...el saldo no cambia                                   esperado=298.0 obtenido=298.0
+OK    P08  GET /pacientes (F5 en ruta interna)                     esperado=200+app-root obtenido=200+app-root
+OK    P10  los .js usan /api y no localhost:8080                   esperado=si obtenido=si
+OK    P09  tras reiniciar el backend, los pagos siguen (9)         esperado=9 obtenido=9
+OK    P11  backend detenido: Nginx responde con el contrato        esperado=502 SERVICIO_NO_DISPONIBLE obtenido=502 SERVICIO_NO_DISPONIBLE
+OK    P11b ...y la SPA sigue cargando                              esperado=200 obtenido=200
+OK    P12  JWT alterado                                            esperado=401 obtenido=401
+OK    P12b JWT alterado no puede escribir                          esperado=401 obtenido=401
+
+Resultado: 17 correctas, 0 con fallo

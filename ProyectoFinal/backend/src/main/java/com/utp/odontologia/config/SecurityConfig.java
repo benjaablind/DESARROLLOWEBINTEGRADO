@@ -129,6 +129,9 @@ public class SecurityConfig {
                         .hasAnyRole(ADMINISTRADOR, ODONTOLOGO)
                         .requestMatchers(GET, "/api/reportes/**").hasAnyRole(ADMINISTRADOR, RECEPCIONISTA)
 
+                        // Diagnostico de integracion (semana 16): solo el administrador.
+                        .requestMatchers("/api/diagnostico/**").hasRole(ADMINISTRADOR)
+
                         // Dashboard, perfil, logout y cualquier otra ruta: autenticado.
                         .anyRequest().authenticated())
                 // Verifica el Bearer Token (firma, exp, iss) antes del controlador.

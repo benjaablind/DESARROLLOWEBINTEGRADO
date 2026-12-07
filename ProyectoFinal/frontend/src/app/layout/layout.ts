@@ -78,6 +78,12 @@ const MENU: ItemMenu[] = [
     icono:
       'M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8M19 8v4M17 10h4',
   },
+  {
+    ruta: '/diagnostico',
+    etiqueta: 'Diagnóstico',
+    modulo: 'diagnostico',
+    icono: 'M22 12h-4l-3 9L9 3l-3 9H2',
+  },
 ];
 
 /** Cascaron de la aplicacion: barra lateral, barra superior y contenido. */

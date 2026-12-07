@@ -1,0 +1,68 @@
+[
+  {
+    "metodo": "POST",
+    "url": "http://localhost:8088/api/auth/login",
+    "estado": 200,
+    "authorization": "(sin token)"
+  },
+  {
+    "metodo": "GET",
+    "url": "http://localhost:8088/api/dashboard",
+    "estado": 200,
+    "authorization": "Bearer eyJhbG...(oculto)"
+  },
+  {
+    "metodo": "GET",
+    "url": "http://localhost:8088/api/pacientes",
+    "estado": 200,
+    "authorization": "Bearer eyJhbG...(oculto)"
+  },
+  {
+    "metodo": "GET",
+    "url": "http://localhost:8088/api/pacientes",
+    "estado": 200,
+    "authorization": "Bearer eyJhbG...(oculto)"
+  },
+  {
+    "metodo": "GET",
+    "url": "http://localhost:8088/api/diagnostico/estado",
+    "estado": 200,
+    "authorization": "Bearer eyJhbG...(oculto)"
+  },
+  {
+    "metodo": "POST",
+    "url": "http://localhost:8088/api/diagnostico/validar",
+    "estado": 400,
+    "authorization": "Bearer eyJhbG...(oculto)"
+  },
+  {
+    "metodo": "GET",
+    "url": "http://localhost:8088/api/diagnosticos/estado",
+    "estado": 404,
+    "authorization": "Bearer eyJhbG...(oculto)"
+  },
+  {
+    "metodo": "POST",
+    "url": "http://localhost:8088/api/diagnostico/validar",
+    "estado": 200,
+    "authorization": "Bearer eyJhbG...(oculto)"
+  },
+  {
+    "metodo": "POST",
+    "url": "http://localhost:8088/api/diagnostico/validar",
+    "estado": 400,
+    "authorization": "Bearer eyJhbG...(oculto)"
+  },
+  {
+    "metodo": "POST",
+    "url": "http://localhost:8088/api/diagnostico/validar",
+    "estado": 400,
+    "authorization": "Bearer eyJhbG...(oculto)"
+  },
+  {
+    "metodo": "POST",
+    "url": "http://localhost:8088/api/diagnostico/validar",
+    "estado": 400,
+    "authorization": "Bearer eyJhbG...(oculto)"
+  }
+]

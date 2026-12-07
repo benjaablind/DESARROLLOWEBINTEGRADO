@@ -1,0 +1,269 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Users/idk/.m2/wrapper/dists/apache-maven-3.9.11/a2d47e15/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.utp:odontologia-backend >---------------------
+[INFO] Building odontologia-backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ odontologia-backend ---
+[INFO] Deleting C:\Users\idk\Downloads\desarollo web\DESARROLLOWEBINTEGRADO\ProyectoFinal\backend\target
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ odontologia-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ odontologia-backend ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 115 source files with javac [debug parameters release 25] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ odontologia-backend ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ odontologia-backend ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 16 source files with javac [debug parameters release 25] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ odontologia-backend ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.utp.odontologia.ArchivoControllerTest
+11:01:52.943 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.utp.odontologia.ArchivoControllerTest]: ArchivoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:01:53.284 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.ArchivoControllerTest
+11:01:53.489 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.utp.odontologia.ArchivoControllerTest]: ArchivoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:01:53.496 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.ArchivoControllerTest
+11:01:53.750 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-07T11:01:55.011-05:00  INFO 17704 --- [odontologia-backend-test] [           main] c.utp.odontologia.ArchivoControllerTest  : Starting ArchivoControllerTest using Java 25.0.4.1 with PID 17704 (started by idk in C:\Users\idk\Downloads\desarollo web\DESARROLLOWEBINTEGRADO\ProyectoFinal\backend)
+2026-12-07T11:01:55.015-05:00  INFO 17704 --- [odontologia-backend-test] [           main] c.utp.odontologia.ArchivoControllerTest  : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T11:01:57.449-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T11:01:57.845-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 357 ms. Found 8 JPA repository interfaces.
+2026-12-07T11:02:00.006-05:00  INFO 17704 --- [odontologia-backend-test] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-07T11:02:00.174-05:00  INFO 17704 --- [odontologia-backend-test] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-07T11:02:01.235-05:00  INFO 17704 --- [odontologia-backend-test] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T11:02:01.295-05:00  INFO 17704 --- [odontologia-backend-test] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-07T11:02:01.578-05:00  INFO 17704 --- [odontologia-backend-test] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:odontologia_test user=SA
+2026-12-07T11:02:01.581-05:00  INFO 17704 --- [odontologia-backend-test] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-07T11:02:01.678-05:00  INFO 17704 --- [odontologia-backend-test] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:odontologia_test]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: odontologia_test/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07T11:02:03.733-05:00  INFO 17704 --- [odontologia-backend-test] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07T11:02:03.952-05:00  INFO 17704 --- [odontologia-backend-test] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T11:02:04.163-05:00  INFO 17704 --- [odontologia-backend-test] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-07T11:02:07.274-05:00  INFO 17704 --- [odontologia-backend-test] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-12-07T11:02:08.238-05:00  INFO 17704 --- [odontologia-backend-test] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-07T11:02:08.238-05:00  INFO 17704 --- [odontologia-backend-test] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-07T11:02:08.243-05:00  INFO 17704 --- [odontologia-backend-test] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 5 ms
+2026-12-07T11:02:08.394-05:00  INFO 17704 --- [odontologia-backend-test] [           main] c.utp.odontologia.ArchivoControllerTest  : Started ArchivoControllerTest in 14.683 seconds (process running for 17.574)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\idk\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.11\byte-buddy-agent-1.18.11.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 17.88 s -- in com.utp.odontologia.ArchivoControllerTest
+[INFO] Running com.utp.odontologia.CitaControllerTest
+2026-12-07T11:02:10.430-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.CitaControllerTest]: CitaControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:10.437-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.CitaControllerTest
+2026-12-07T11:02:10.439-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.CitaControllerTest]: CitaControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:10.443-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.CitaControllerTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.959 s -- in com.utp.odontologia.CitaControllerTest
+[INFO] Running com.utp.odontologia.ContratoErroresTest
+2026-12-07T11:02:11.393-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.ContratoErroresTest]: ContratoErroresTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:11.398-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.ContratoErroresTest
+2026-12-07T11:02:11.400-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.ContratoErroresTest]: ContratoErroresTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:11.403-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.ContratoErroresTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.187 s -- in com.utp.odontologia.ContratoErroresTest
+[INFO] Running com.utp.odontologia.CorsTest
+2026-12-07T11:02:11.580-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.CorsTest]: CorsTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:11.583-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.CorsTest
+2026-12-07T11:02:11.585-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.CorsTest]: CorsTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:11.589-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.CorsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 s -- in com.utp.odontologia.CorsTest
+[INFO] Running com.utp.odontologia.DashboardControllerTest
+2026-12-07T11:02:11.632-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.DashboardControllerTest]: DashboardControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:11.638-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.DashboardControllerTest
+2026-12-07T11:02:11.640-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.DashboardControllerTest]: DashboardControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:11.644-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.DashboardControllerTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.563 s -- in com.utp.odontologia.DashboardControllerTest
+[INFO] Running com.utp.odontologia.DiagnosticoControllerTest
+2026-12-07T11:02:12.191-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.DiagnosticoControllerTest]: DiagnosticoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:12.193-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.DiagnosticoControllerTest
+2026-12-07T11:02:12.195-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.DiagnosticoControllerTest]: DiagnosticoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:12.200-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.DiagnosticoControllerTest
+[INFO] Running Como administrador
+2026-12-07T11:02:12.223-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.DiagnosticoControllerTest$ComoAdministrador]: ComoAdministrador does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:12.226-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.DiagnosticoControllerTest$ComoAdministrador
+2026-12-07T11:02:12.228-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.DiagnosticoControllerTest$ComoAdministrador]: ComoAdministrador does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:12.228-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.DiagnosticoControllerTest]: DiagnosticoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:12.231-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.DiagnosticoControllerTest$ComoAdministrador
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.169 s -- in Como administrador
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.200 s -- in com.utp.odontologia.DiagnosticoControllerTest
+[INFO] Running com.utp.odontologia.HistoriaClinicaControllerTest
+2026-12-07T11:02:12.395-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.HistoriaClinicaControllerTest]: HistoriaClinicaControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:12.399-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.HistoriaClinicaControllerTest
+2026-12-07T11:02:12.400-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.HistoriaClinicaControllerTest]: HistoriaClinicaControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:12.404-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.HistoriaClinicaControllerTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.415 s -- in com.utp.odontologia.HistoriaClinicaControllerTest
+[INFO] Running com.utp.odontologia.OdontogramaControllerTest
+2026-12-07T11:02:12.810-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.OdontogramaControllerTest]: OdontogramaControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:12.813-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.OdontogramaControllerTest
+2026-12-07T11:02:12.814-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.OdontogramaControllerTest]: OdontogramaControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:12.816-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.OdontogramaControllerTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.509 s -- in com.utp.odontologia.OdontogramaControllerTest
+[INFO] Running com.utp.odontologia.PacienteControllerTest
+2026-12-07T11:02:13.320-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.PacienteControllerTest]: PacienteControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:13.322-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.PacienteControllerTest
+2026-12-07T11:02:13.324-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.PacienteControllerTest]: PacienteControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:13.327-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.PacienteControllerTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.640 s -- in com.utp.odontologia.PacienteControllerTest
+[INFO] Running com.utp.odontologia.PagoControllerTest
+2026-12-07T11:02:13.960-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.PagoControllerTest]: PagoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:13.963-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.PagoControllerTest
+2026-12-07T11:02:13.965-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.PagoControllerTest]: PagoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:13.968-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.PagoControllerTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.524 s -- in com.utp.odontologia.PagoControllerTest
+[INFO] Running com.utp.odontologia.ReporteControllerTest
+2026-12-07T11:02:14.485-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.ReporteControllerTest]: ReporteControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:14.488-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.ReporteControllerTest
+2026-12-07T11:02:14.489-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.ReporteControllerTest]: ReporteControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:14.492-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.ReporteControllerTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.351 s -- in com.utp.odontologia.ReporteControllerTest
+[INFO] Running com.utp.odontologia.SeguridadTest
+2026-12-07T11:02:14.837-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest]: SeguridadTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:14.840-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.SeguridadTest
+2026-12-07T11:02:14.842-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest]: SeguridadTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:14.844-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.SeguridadTest
+[INFO] Running Datos propios: contrasena y permisos
+2026-12-07T11:02:17.585-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest$DatosPropios]: DatosPropios does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:17.589-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.SeguridadTest$DatosPropios
+2026-12-07T11:02:17.590-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest$DatosPropios]: DatosPropios does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:17.591-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest]: SeguridadTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:17.595-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.SeguridadTest$DatosPropios
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.111 s -- in Datos propios: contrasena y permisos
+[INFO] Running ASISTENTE: solo consulta pacientes y citas
+2026-12-07T11:02:19.697-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest$Asistente]: Asistente does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:19.701-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.SeguridadTest$Asistente
+2026-12-07T11:02:19.702-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest$Asistente]: Asistente does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:19.702-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest]: SeguridadTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:19.704-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.SeguridadTest$Asistente
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.121 s -- in ASISTENTE: solo consulta pacientes y citas
+[INFO] Running ODONTOLOGO: informacion clinica; no caja ni usuarios
+2026-12-07T11:02:20.818-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest$Odontologo]: Odontologo does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:20.820-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.SeguridadTest$Odontologo
+2026-12-07T11:02:20.821-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest$Odontologo]: Odontologo does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:20.822-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest]: SeguridadTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:20.824-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.SeguridadTest$Odontologo
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.733 s -- in ODONTOLOGO: informacion clinica; no caja ni usuarios
+[INFO] Running RECEPCIONISTA: pacientes, citas, pagos y reportes; nada clinico
+2026-12-07T11:02:21.552-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest$Recepcionista]: Recepcionista does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:21.554-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.SeguridadTest$Recepcionista
+2026-12-07T11:02:21.555-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest$Recepcionista]: Recepcionista does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:21.555-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.SeguridadTest]: SeguridadTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:21.557-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.SeguridadTest$Recepcionista
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.808 s -- in RECEPCIONISTA: pacientes, citas, pagos y reportes; nada clinico
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.524 s -- in com.utp.odontologia.SeguridadTest
+[INFO] Running com.utp.odontologia.TransaccionesYPersistenciaTest
+2026-12-07T11:02:23.369-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.TransaccionesYPersistenciaTest]: TransaccionesYPersistenciaTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:23.379-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.TransaccionesYPersistenciaTest
+2026-12-07T11:02:23.381-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.TransaccionesYPersistenciaTest]: TransaccionesYPersistenciaTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:23.383-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.TransaccionesYPersistenciaTest
+2026-12-07T11:02:23.389-05:00  INFO 17704 --- [odontologia-backend-test] [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-07T11:02:23.436-05:00  INFO 17704 --- [odontologia-backend-test] [           main] c.u.o.TransaccionesYPersistenciaTest     : Starting TransaccionesYPersistenciaTest using Java 25.0.4.1 with PID 17704 (started by idk in C:\Users\idk\Downloads\desarollo web\DESARROLLOWEBINTEGRADO\ProyectoFinal\backend)
+2026-12-07T11:02:23.436-05:00  INFO 17704 --- [odontologia-backend-test] [           main] c.u.o.TransaccionesYPersistenciaTest     : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T11:02:23.865-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T11:02:23.901-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 32 ms. Found 8 JPA repository interfaces.
+2026-12-07T11:02:24.138-05:00  INFO 17704 --- [odontologia-backend-test] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-07T11:02:24.179-05:00  INFO 17704 --- [odontologia-backend-test] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T11:02:24.180-05:00  INFO 17704 --- [odontologia-backend-test] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-07T11:02:24.182-05:00  INFO 17704 --- [odontologia-backend-test] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:odontologia_test user=SA
+2026-12-07T11:02:24.182-05:00  INFO 17704 --- [odontologia-backend-test] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-07T11:02:24.183-05:00  INFO 17704 --- [odontologia-backend-test] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:odontologia_test]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: odontologia_test/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07T11:02:24.552-05:00  INFO 17704 --- [odontologia-backend-test] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07T11:02:24.618-05:00  INFO 17704 --- [odontologia-backend-test] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T11:02:25.319-05:00  INFO 17704 --- [odontologia-backend-test] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-12-07T11:02:25.529-05:00  INFO 17704 --- [odontologia-backend-test] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-07T11:02:25.529-05:00  INFO 17704 --- [odontologia-backend-test] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-07T11:02:25.531-05:00  INFO 17704 --- [odontologia-backend-test] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-07T11:02:25.578-05:00  INFO 17704 --- [odontologia-backend-test] [           main] c.u.o.TransaccionesYPersistenciaTest     : Started TransaccionesYPersistenciaTest in 2.188 seconds (process running for 34.757)
+2026-12-07T11:02:25.710-05:00  WARN 17704 --- [odontologia-backend-test] [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 23503, SQLState: 23503
+2026-12-07T11:02:25.710-05:00  WARN 17704 --- [odontologia-backend-test] [           main] org.hibernate.orm.jdbc.error             : Violación de una restricción de Integridad Referencial: "fknqrsxxcuysfcxiekvixm7h8r1: public.citas FOREIGN KEY(paciente_id) REFERENCES public.pacientes(id) (CAST(1 AS BIGINT))"
+Referential integrity constraint violation: "fknqrsxxcuysfcxiekvixm7h8r1: public.citas FOREIGN KEY(paciente_id) REFERENCES public.pacientes(id) (CAST(1 AS BIGINT))"; SQL statement:
+delete from pacientes where id=? [23503-240]
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.365 s -- in com.utp.odontologia.TransaccionesYPersistenciaTest
+[INFO] Running com.utp.odontologia.TratamientoControllerTest
+2026-12-07T11:02:25.737-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.TratamientoControllerTest]: TratamientoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:25.741-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.TratamientoControllerTest
+2026-12-07T11:02:25.750-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.TratamientoControllerTest]: TratamientoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:25.754-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.TratamientoControllerTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.536 s -- in com.utp.odontologia.TratamientoControllerTest
+[INFO] Running com.utp.odontologia.UsuarioControllerTest
+2026-12-07T11:02:26.275-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.UsuarioControllerTest]: UsuarioControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:26.278-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.UsuarioControllerTest
+2026-12-07T11:02:26.279-05:00  INFO 17704 --- [odontologia-backend-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.utp.odontologia.UsuarioControllerTest]: UsuarioControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T11:02:26.281-05:00  INFO 17704 --- [odontologia-backend-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.utp.odontologia.OdontologiaApplication for test class com.utp.odontologia.UsuarioControllerTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.788 s -- in com.utp.odontologia.UsuarioControllerTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 199, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ odontologia-backend ---
+[INFO] Building jar: C:\Users\idk\Downloads\desarollo web\DESARROLLOWEBINTEGRADO\ProyectoFinal\backend\target\odontologia-backend-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ odontologia-backend ---
+[INFO] Replacing main artifact C:\Users\idk\Downloads\desarollo web\DESARROLLOWEBINTEGRADO\ProyectoFinal\backend\target\odontologia-backend-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\idk\Downloads\desarollo web\DESARROLLOWEBINTEGRADO\ProyectoFinal\backend\target\odontologia-backend-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  56.685 s
+[INFO] Finished at: 2026-12-07T11:02:34-05:00
+[INFO] ------------------------------------------------------------------------
+exit=0

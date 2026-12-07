@@ -9,6 +9,7 @@ import java.util.List;
 
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Component;
 
 import com.utp.odontologia.model.Antecedentes;
@@ -44,8 +45,15 @@ import com.utp.odontologia.repository.UsuarioRepository;
  *
  * Las pruebas vacian la base antes de cada caso (LimpiadorBaseDatos), asi que
  * estos datos no interfieren con ellas.
+ *
+ * Semana 17: incluye cuentas con contrasenas conocidas (admin / admin123...),
+ * aceptables en el laboratorio pero no en un servidor publico. Por eso solo se
+ * cargan con el perfil "lab", que es el perfil por defecto en local
+ * (spring.profiles.default=lab) y el que usa Docker Compose. Un despliegue real
+ * arranca con SPRING_PROFILES_ACTIVE=prod y crea los usuarios de forma segura.
  */
 @Component
+@Profile("lab")
 public class DatosIniciales implements CommandLineRunner {
 
     private final UsuarioRepository usuarios;
